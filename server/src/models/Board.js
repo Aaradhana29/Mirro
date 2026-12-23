@@ -1,0 +1,1 @@
+import mongoose from "mongoose";const s=new mongoose.Schema({name:{type:String,required:true},workspace:{type:mongoose.Schema.Types.ObjectId,ref:"Workspace",required:true},createdBy:{type:mongoose.Schema.Types.ObjectId,ref:"User",required:true},isArchived:{type:Boolean,default:false}},{timestamps:true});export default mongoose.model("Board",s);
